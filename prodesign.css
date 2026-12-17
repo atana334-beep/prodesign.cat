@@ -150,11 +150,27 @@ nav a:hover {
 }
 
 #formulari {
-	background-color: #D6D6D6;
+	background-color: #7DD3FC;
 	color: black;
 	border-radius: 10px;
 	width: 200px;
 	padding: 14px;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	margin-top: 10px;
+}
+
+#formulari button {
+	background-color: #DEDEDE;
+	color: #0f172a;
+	padding: 10px 20px;
+	border: none;
+	margin-top: 20px;
+	border-radius: 6px;
+	font-size: 14px;
+	font-weight: 550;
+	cursor: pointer;
+	transition: opacity 0.2s;
 }
 
 footer {
